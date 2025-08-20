@@ -1,0 +1,139 @@
+.container{
+    width: 100%;  
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+}
+.head{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+}
+.head1{
+    width: 60%;
+    margin :10px;
+}
+.head1 h1{
+ font-size: 20px;
+}
+.head1 button{
+border: none;
+border-radius: 10px;
+background-color: blue;
+color: white;
+padding: 6px;
+width: 90px;
+margin-bottom: 10px;
+}
+.head2{
+    width: 40%;
+}
+.head2 img{
+    width: 130px;
+    
+}
+.mid1{
+   width: 98%;
+      display: flex;
+    flex-direction: row;
+    background-color: rgb(196, 214, 235);
+    border-radius: 10px;
+
+} 
+.mid1-left{
+    width: 30%;
+}
+
+.mid1-left img{
+    width: 100%;
+    background-color: rgb(196, 214, 235);
+
+}
+.mid1-right{
+    width:70%
+}
+.mid1-right h1{
+    font-size:20px
+}.mid1-right p{
+    font-size:14px;
+    color: gray;
+}
+.mid2{
+   width: 100%;
+     display: flex;
+    flex-direction: column;
+} 
+.mid2-hed h1{
+     font-size:20px;
+}
+.mid-data{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+.card1,.card2,.card3{
+    width: 33%;
+    margin: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    color: white;
+   padding: 10px;
+   border-radius: 10px;
+}
+.card1{
+    background-color: rgb(71, 226, 71);
+}
+.card2{
+    background-color: rgb(226, 71, 143);
+}
+.card3{
+    background-color: rgb(163, 78, 243);
+}
+
+.card-img img{
+    width: 100%;
+}
+
+.foot{
+   width: 98%;
+} 
+.foot h1{
+  font-size:20px;
+}
+.foot-main{
+    display: flex;
+    flex-direction: row;
+    background-color: pink;
+     border-radius: 10px;
+}
+.foot-left{
+    width: 30%;
+}
+.foot-left img{
+    width: 70%;
+    padding: 10px;
+}
+.foot-right{
+    width: 70%;
+}
+.foot-right h2{
+  font-size: 20px;
+}
+.foot-right p{
+    font-size: 14x;
+    color: gray;
+}
+.foot-right button{
+border: none;
+border-radius: 10px;
+background-color: blue;
+color: white;
+padding: 6px;
+width: 90px;
+margin-bottom: 10px;
+
+}
